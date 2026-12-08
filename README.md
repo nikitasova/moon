@@ -7,6 +7,7 @@ Status, keyboard layout, menu bar icons, moving windows, displays, Clean and Awa
 
 <p align="center">
   <a href="https://github.com/nikitasova/moon/releases/latest"><img src="https://img.shields.io/github/v/release/nikitasova/moon?label=version&style=flat-square&color=8787D7" alt="Version"></a>
+  <a href="https://github.com/nikitasova/moon/releases"><img src="https://img.shields.io/github/downloads/nikitasova/moon/total?label=downloads&style=flat-square&color=64759A" alt="Downloads"></a>
   <a href="#-install"><img src="https://img.shields.io/badge/macOS-14%2B-555?style=flat-square&logo=apple&logoColor=white" alt="macOS 14 or later"></a>
   <a href="#-install"><img src="https://img.shields.io/badge/Apple_silicon_%7C_Intel-555?style=flat-square" alt="Apple silicon and Intel"></a>
   <a href="#-install"><img src="https://img.shields.io/badge/Homebrew-cask-FF875F?style=flat-square&logo=homebrew&logoColor=white" alt="Homebrew cask"></a>
