@@ -24,10 +24,10 @@ Status, keyboard layout, menu bar icons, moving windows, displays, Clean and Awa
 
 ## 📦 Install
 
-**Download** the DMG from [Releases](https://github.com/nikitasova/moon/releases/latest), open it and drag Moon to
+💿 **Download** the DMG from [Releases](https://github.com/nikitasova/moon/releases/latest), open it and drag Moon to
 Applications.
 
-**Homebrew:**
+🍺 **Homebrew:**
 
 ```sh
 brew tap nikitasova/moon https://github.com/nikitasova/moon
@@ -38,10 +38,10 @@ macOS 14 Sonoma or later, Apple silicon or Intel. Moon is signed with Developer 
 launch macOS asks once whether to open it. Updates come from inside Moon: it checks once a day and asks before
 installing.
 
-**Tested on** a Mac with Apple M4 Max and macOS 15 Sequoia. Intel Macs run the same app but haven't been tested:
+🧪 **Tested on** a Mac with Apple M4 Max and macOS 15 Sequoia. Intel Macs run the same app but haven't been tested:
 turning displays off isn't available there, and temperatures may not show.
 
-**Permissions.** Moon asks for each one when you turn on the feature that needs it:
+🔑 **Permissions.** Moon asks for each one when you turn on the feature that needs it:
 
 - **Input Monitoring** — switching layouts with keys, and Clean, which locks the keys.
 - **Accessibility** — hiding menu bar icons and moving windows.
