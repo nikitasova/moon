@@ -6,6 +6,17 @@
     <description>Moon updates</description>
     <language>en</language>
     <item>
+      <title>Moon 1.0.1</title>
+      <pubDate>Tue, 08 Dec 2026 15:39:46 GMT</pubDate>
+      <sparkle:version>1000103</sparkle:version>
+      <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description>## Fixed
+
+- Keep the hid++ run loop mode alive while a receiver is scheduled</description>
+      <enclosure url="https://github.com/nikitasova/moon/releases/download/v1.0.1/Moon-1.0.1.dmg" type="application/octet-stream" sparkle:edSignature="cboGN4lEANcP4t7BM+EfxxnaTq/eGrm0jOKQyksLXkBABBjtEXoOq74f4mzBrOskoqC/hAJsw18Zv4qB3sziAw==" length="7093446" />
+    </item>
+    <item>
       <title>Moon 1.0.0</title>
       <pubDate>Tue, 08 Dec 2026 01:53:23 GMT</pubDate>
       <sparkle:version>1000003</sparkle:version>
