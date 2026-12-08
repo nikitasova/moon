@@ -2,8 +2,17 @@
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
   <channel>
     <title>Moon</title>
-    <link>https://nikitasova.github.io/moon/appcast.xml</link>
+    <link>https://updates.gomoon.app/appcast.xml</link>
     <description>Moon updates</description>
     <language>en</language>
+    <item>
+      <title>Moon 1.0.0</title>
+      <pubDate>Tue, 08 Dec 2026 01:53:23 GMT</pubDate>
+      <sparkle:version>1000003</sparkle:version>
+      <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description>First public release.</description>
+      <enclosure url="https://github.com/nikitasova/moon/releases/download/v1.0.0/Moon-1.0.0.dmg" type="application/octet-stream" sparkle:edSignature="y0nNNhKwbACwdrv8ZZgdp2ES2LQkKvO6TlYv/tYp0wehAtjyGrJyqZ+k0GCQCtzFmrgRo9sAJzPOhF8x2XT/Bg==" length="7093763" />
+    </item>
   </channel>
 </rss>
