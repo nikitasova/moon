@@ -1,61 +1,83 @@
-<p align="center"><img src="assets/hero.png" alt="Moon: the panel and the Status window" width="900"></p>
+<p align="center"><img src="assets/icon.png" width="128" alt=""></p>
 
 <h1 align="center">Moon</h1>
-<p align="center">A quiet menu bar companion for macOS · <a href="README.ru.md">По-русски</a></p>
 
-## What it does
+<p align="center"><b>Discover the Moon — a quiet menu bar companion for macOS.</b><br>
+Status, keyboard layout, menu bar icons, moving windows, displays, Clean and Awake, all in one small app.</p>
 
-1. **Keyboard layout.** Switch layouts with one key or a chord, see the current one in the panel.
-   <br><img src="assets/window-layout.png" width="600">
-2. **Menu bar icons.** Hide the icons you don't need behind one dot, reach them all in the **All Icons** window.
-   <br><img src="assets/window-tools-menuBar.png" width="600"> <img src="assets/menubar-icon-list.png" width="280">
-3. **Windows.** Move and drag windows with a modifier, without aiming for the title bar.
-   <br><img src="assets/window-tools-windows.png" width="600">
-4. **Displays.** Turn a display off and back on without unplugging it.
-   <br><img src="assets/window-tools-displays.png" width="600">
-5. **Clean.** Lock the keyboard while you wipe it.
-   <br><img src="assets/window-tools-clean.png" width="600">
-6. **Awake.** Keep the Mac awake for a while or until you say so.
-   <br><img src="assets/window-tools-awake.png" width="600">
+<p align="center">
+  <a href="https://github.com/nikitasova/moon/releases/latest"><img src="https://img.shields.io/github/v/release/nikitasova/moon?label=version&style=flat-square&color=8787D7" alt="Version"></a>
+  <a href="#-install"><img src="https://img.shields.io/badge/macOS-14%2B-555?style=flat-square&logo=apple&logoColor=white" alt="macOS 14 or later"></a>
+  <a href="#-install"><img src="https://img.shields.io/badge/Apple_silicon_%7C_Intel-555?style=flat-square" alt="Apple silicon and Intel"></a>
+  <a href="#-install"><img src="https://img.shields.io/badge/Homebrew-cask-FF875F?style=flat-square&logo=homebrew&logoColor=white" alt="Homebrew cask"></a>
+  <a href="#-install"><img src="https://img.shields.io/badge/notarized-Developer_ID-D75F5F?style=flat-square" alt="Signed with Developer ID and notarized by Apple"></a>
+</p>
 
-And **Status** with the panel: CPU, GPU, memory, disk, network, battery, accessories and the busiest apps.
+<p align="center">
+  <a href="https://github.com/nikitasova/moon/releases/latest"><b>Download</b></a> ·
+  <a href="#-install"><b>Homebrew</b></a> ·
+  <a href="https://github.com/nikitasova/moon/releases"><b>Release notes</b></a> ·
+  <a href="https://github.com/nikitasova/moon/issues"><b>Feedback</b></a>
+</p>
 
-## Light
+<p align="center"><img src="assets/hero.webp" width="900" alt="Moon: the window's main screen and Status, beside four layouts of the panel from the menu bar"></p>
 
-Measured on a MacBook Pro with M4 Max, December 2026:
+## 📦 Install
 
-- **In the background** — panel and window closed, a temperature beside the icon, icons hidden, window moving on:
-  about 0.5% of one CPU core and 100 MB of memory.
-- **With the Status window open:** about 3.5% of one core; it refreshes every 2 seconds.
+**Download** the DMG from [Releases](https://github.com/nikitasova/moon/releases/latest), open it and drag Moon to
+Applications.
+
+**Homebrew:**
+
+```sh
+brew tap nikitasova/moon https://github.com/nikitasova/moon
+brew install --cask nikitasova/moon/moon
+```
+
+macOS 14 Sonoma or later, Apple silicon or Intel. Moon is signed with Developer ID and notarized by Apple: on first
+launch macOS asks once whether to open it. Updates come from inside Moon: it checks once a day and asks before
+installing.
+
+**Permissions.** Moon asks for each one when you turn on the feature that needs it:
+
+- **Input Monitoring** — switching layouts with keys, and Clean, which locks the keys.
+- **Accessibility** — hiding menu bar icons and moving windows.
+
+## ✨ Features
+
+<p align="center"><img src="assets/features.png" width="900" alt="Status with CPU, GPU, memory, disk, network, battery and accessories, then keyboard layout, menu bar icons, moving windows, displays, Clean and Awake"></p>
+
+
+## 🪶 Light
+
+<p align="center"><img src="assets/light.png" width="900" alt="About 0.7% of one CPU core and 62 MB of memory in the background, 3.5% with the Status window open"></p>
 
 With the panel and the window closed, Moon reads no load, disk or network figures. Only what you turn on keeps
 running: a reading beside the icon (every 3 seconds, only while the screen is on), an animated icon, hidden icons.
 The Moon phase and a battery check wake it once an hour.
 
-## Install
+## 🔒 Privacy
 
-- **Download** the DMG from [Releases](https://github.com/nikitasova/moon/releases/latest) and drag Moon to Applications.
-- **Homebrew:**
+No telemetry, no account. Moon goes online only to check for updates and for the speed test you start yourself.
 
-  ```sh
-  brew tap nikitasova/moon https://github.com/nikitasova/moon
-  brew install --cask nikitasova/moon/moon
-  ```
+## 🗑️ Uninstall
 
-Moon is signed with Developer ID and notarized by Apple. On first launch macOS asks once whether to open an app
-downloaded from the internet. Updates come from inside Moon.
+Quit Moon and move it from Applications to the Trash, or run `brew uninstall --zap --cask moon`. Its settings are in
+`~/Library/Preferences/nesova.Moon.plist`. In **System Settings › Privacy & Security**, remove Moon from Input
+Monitoring and Accessibility.
 
-**Permissions.** Input Monitoring — for switching layouts with keys. Accessibility — for the menu bar icons and for
-moving windows. Moon asks for each when you turn its feature on.
+## 💬 Feedback
 
-## Privacy
+Found a bug or missing something? Open an [issue](https://github.com/nikitasova/moon/issues).
 
-No telemetry. Moon goes online only to check for updates and for the speed test you start yourself.
+## 🔭 Coming
 
-## Coming
+- [ ] **Network Limit** — a speed cap for chosen apps.
 
-**Network Limit** — a speed cap for chosen apps.
+## 🔍 Keywords
 
-## Requirements
+`macos`, `menu-bar`, `menu-bar-app`, `moon-phase`, `system-monitor`, `cpu-monitor`, `gpu-monitor`, `memory-monitor`, `disk-monitor`, `network-monitor`, `battery-monitor`, `temperature-sensors`, `bluetooth-battery`, `keyboard-layout`, `input-source-switcher`, `menu-bar-manager`, `hide-menu-bar-icons`, `window-mover`, `multi-monitor`, `turn-off-display`, `keyboard-cleaner`, `keep-awake`, `prevent-sleep`, `apple-silicon`, `swift`, `swiftui`, `homebrew-cask`, `sparkle`
 
-macOS 14 Sonoma or later, Apple silicon or Intel.
+---
+
+<p align="center"><sub>Made by <a href="https://nesova.dev">nesova.dev</a></sub></p>
