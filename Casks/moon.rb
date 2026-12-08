@@ -1,6 +1,6 @@
 cask "moon" do
-  version "1.0.0"
-  sha256 "dfcf27394a65883a87d8af8b02a596b45d0a7ff3442046673d559ab1e28f8893"
+  version "1.0.1"
+  sha256 "e4d59cea418e20bb95ad97de23e9dc0b922c0cabfdf27af5dd8164ae76bec9ff"
 
   url "https://github.com/nikitasova/moon/releases/download/v#{version}/Moon-#{version}.dmg"
   name "Moon"
