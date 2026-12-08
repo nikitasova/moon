@@ -12,6 +12,7 @@ Status, keyboard layout, menu bar icons, moving windows, displays, Clean and Awa
   <a href="#-install"><img src="https://img.shields.io/badge/Apple_silicon_%7C_Intel-555?style=flat-square" alt="Apple silicon and Intel"></a>
   <a href="#-install"><img src="https://img.shields.io/badge/Homebrew-cask-FF875F?style=flat-square&logo=homebrew&logoColor=white" alt="Homebrew cask"></a>
   <a href="#-install"><img src="https://img.shields.io/badge/notarized-Developer_ID-D75F5F?style=flat-square" alt="Signed with Developer ID and notarized by Apple"></a>
+  <a href="LICENSE.md"><img src="https://img.shields.io/badge/license-PolyForm_Strict_1.0.0-555?style=flat-square" alt="PolyForm Strict License 1.0.0"></a>
 </p>
 
 <p align="center">
@@ -77,6 +78,14 @@ Found a bug or missing something? Open an [issue](https://github.com/nikitasova/
 ## 🔭 Coming
 
 - [ ] **Network Limit** — a speed cap for chosen apps.
+
+## 📄 License
+
+Moon is free to use for any noncommercial purpose. The app, its code, texts and pictures are under the
+[PolyForm Strict License 1.0.0](LICENSE.md): copying, changing and redistributing them is not allowed. Sparkle, which
+Moon uses for updates, keeps its MIT License.
+
+© 2026 Nikita Savvin | nesova.dev
 
 ## 🔍 Keywords
 
