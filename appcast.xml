@@ -6,6 +6,23 @@
     <description>Moon updates</description>
     <language>en</language>
     <item>
+      <title>Moon 1.0.2</title>
+      <pubDate>Wed, 09 Dec 2026 12:09:55 GMT</pubDate>
+      <sparkle:version>1000203</sparkle:version>
+      <sparkle:shortVersionString>1.0.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description>## New
+
+- Add the panel-poster snapshot and a made-up macOS version
+- Drop clean and awake from the poster panel
+- Render at the scale of -MoonSnapshotScale
+
+## Fixed
+
+- Keep the panel closed on a click on the menu bar icon</description>
+      <enclosure url="https://github.com/nikitasova/moon/releases/download/v1.0.2/Moon-1.0.2.dmg" type="application/octet-stream" sparkle:edSignature="B3fl+kXWwQ5SsK6WGaFfz+rsuz9uA6L5p/E9nuhqfjQ0NI9caf238tFyl7I0KES7pJyWpKgQ2auzcBQbJft6Dw==" length="7094670" />
+    </item>
+    <item>
       <title>Moon 1.0.1</title>
       <pubDate>Tue, 08 Dec 2026 15:39:46 GMT</pubDate>
       <sparkle:version>1000103</sparkle:version>
