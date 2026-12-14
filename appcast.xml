@@ -6,6 +6,58 @@
     <description>Moon updates</description>
     <language>en</language>
     <item>
+      <title>Moon 1.1.0</title>
+      <pubDate>Mon, 14 Dec 2026 10:28:48 GMT</pubDate>
+      <sparkle:version>1010003</sparkle:version>
+      <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description>## New
+
+- Open all icons on a right click on the toggle
+- Grow the list by a double click on its top edge
+- Parse a nettop snapshot
+- Turn two snapshots into speeds
+- Sum the traffic by app
+- Read nettop and name its processes
+- Share one nettop reading between the page and the panel
+- Sum traffic by app and sort by it
+- Read the network with the page
+- Make one network reading for the app
+- Show NET and a green globe in the app list
+- Open the apps on the network from the Network card
+- Draw traffic in the app history and toggle its lines
+- Show each process's ports, speed and connections
+- Add the speed chip, the network summary and the services window
+- List the busiest apps in the Network tile
+- Translate the network apps strings
+- Open a network app in Status from the panel
+- Choose how often the app list updates
+- List every port of a process under its row
+- Show the refresh step over the app list too
+- Show the whole name of a process on hover
+- Refresh the app list by hand or turn auto refresh off
+- Fold the grown app list when its tab is clicked again
+
+## Fixed
+
+- Show that a device behind a receiver charges
+- Put charging before via receiver
+- Mark a charging device with a green bolt
+- Let the list header answer the grow double click
+- Center the count in a stepper without a unit
+- Keep the network apps list between openings
+- Open a process by its row and list all its connections
+- Keep the network app rows aligned
+- Open the app window with every process folded
+- Show a process's connection ports in its row
+- Keep the connections label off the port chips
+- Name a process by its whole executable name
+- Read health as macOS does
+- Copy a process's name and path from its row
+- Refresh every 5 seconds by default</description>
+      <enclosure url="https://github.com/nikitasova/moon/releases/download/v1.1.0/Moon-1.1.0.dmg" type="application/octet-stream" sparkle:edSignature="1sn9SwZqrNjQfwkyOStxIev4ZxdHiIx+fZ0BziOXO6/nX8HlisdmhK9PDIuXkG8Q0WKdl0m7PrEO6AjdvnEnDg==" length="7356707" />
+    </item>
+    <item>
       <title>Moon 1.0.2</title>
       <pubDate>Wed, 09 Dec 2026 12:09:55 GMT</pubDate>
       <sparkle:version>1000203</sparkle:version>
