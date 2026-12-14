@@ -6,6 +6,21 @@
     <description>Moon updates</description>
     <language>en</language>
     <item>
+      <title>Moon 1.1.1</title>
+      <pubDate>Mon, 14 Dec 2026 11:48:58 GMT</pubDate>
+      <sparkle:version>1010103</sparkle:version>
+      <sparkle:shortVersionString>1.1.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description>## New
+
+- Updates: if you missed a few versions, the update window shows what changed in each of them, newest on top
+
+## Fixed
+
+- The All Icons list no longer flickers when it opens</description>
+      <enclosure url="https://github.com/nikitasova/moon/releases/download/v1.1.1/Moon-1.1.1.dmg" type="application/octet-stream" sparkle:edSignature="3QofuAR4bzgM53hHeMQ6Z46792gLSBi4GXGXUAVUoK+G/FG0wXXHSTfjuEBUJu/bhTocVSZimmUDugv3CI2sBA==" length="7412473" />
+    </item>
+    <item>
       <title>Moon 1.1.0</title>
       <pubDate>Mon, 14 Dec 2026 10:28:48 GMT</pubDate>
       <sparkle:version>1010003</sparkle:version>
@@ -46,15 +61,6 @@
 
 - Keep the hid++ run loop mode alive while a receiver is scheduled</description>
       <enclosure url="https://github.com/nikitasova/moon/releases/download/v1.0.1/Moon-1.0.1.dmg" type="application/octet-stream" sparkle:edSignature="cboGN4lEANcP4t7BM+EfxxnaTq/eGrm0jOKQyksLXkBABBjtEXoOq74f4mzBrOskoqC/hAJsw18Zv4qB3sziAw==" length="7093446" />
-    </item>
-    <item>
-      <title>Moon 1.0.0</title>
-      <pubDate>Tue, 08 Dec 2026 01:53:23 GMT</pubDate>
-      <sparkle:version>1000003</sparkle:version>
-      <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description>First public release.</description>
-      <enclosure url="https://github.com/nikitasova/moon/releases/download/v1.0.0/Moon-1.0.0.dmg" type="application/octet-stream" sparkle:edSignature="y0nNNhKwbACwdrv8ZZgdp2ES2LQkKvO6TlYv/tYp0wehAtjyGrJyqZ+k0GCQCtzFmrgRo9sAJzPOhF8x2XT/Bg==" length="7093763" />
     </item>
   </channel>
 </rss>
