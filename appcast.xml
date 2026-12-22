@@ -6,6 +6,19 @@
     <description>Moon updates</description>
     <language>en</language>
     <item>
+      <title>Moon 1.2.1</title>
+      <pubDate>Tue, 22 Dec 2026 02:18:48 GMT</pubDate>
+      <sparkle:version>1020103</sparkle:version>
+      <sparkle:shortVersionString>1.2.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description>## Fixed
+
+- Magnifier: the picture no longer slides when you aim it near an edge of the screen
+- Cursor highlight: Tilt leans away the side you click, and the circle no longer offers Rotate
+- Drawing: the pointer dot of the regular and bold lines sits closer to their width</description>
+      <enclosure url="https://github.com/nikitasova/moon/releases/download/v1.2.1/Moon-1.2.1.dmg" type="application/octet-stream" sparkle:edSignature="NKw84LeAX2zMhFs+Hlg7Gz8uPqhnH+Br5mvVkBBNP+EX3FiNJu0q+ZwOL1ZU/TKw2fOXUAEaxq721Sk6EU5xAw==" length="8338020" />
+    </item>
+    <item>
       <title>Moon 1.2.0</title>
       <pubDate>Tue, 22 Dec 2026 01:17:06 GMT</pubDate>
       <sparkle:version>1020003</sparkle:version>
@@ -60,17 +73,6 @@
 - Devices behind a receiver show when they charge, with a green bolt
 - Smaller fixes in Settings</description>
       <enclosure url="https://github.com/nikitasova/moon/releases/download/v1.1.0/Moon-1.1.0.dmg" type="application/octet-stream" sparkle:edSignature="1sn9SwZqrNjQfwkyOStxIev4ZxdHiIx+fZ0BziOXO6/nX8HlisdmhK9PDIuXkG8Q0WKdl0m7PrEO6AjdvnEnDg==" length="7356707" />
-    </item>
-    <item>
-      <title>Moon 1.0.2</title>
-      <pubDate>Wed, 09 Dec 2026 12:09:55 GMT</pubDate>
-      <sparkle:version>1000203</sparkle:version>
-      <sparkle:shortVersionString>1.0.2</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description>## Fixed
-
-- Keep the panel closed on a click on the menu bar icon</description>
-      <enclosure url="https://github.com/nikitasova/moon/releases/download/v1.0.2/Moon-1.0.2.dmg" type="application/octet-stream" sparkle:edSignature="B3fl+kXWwQ5SsK6WGaFfz+rsuz9uA6L5p/E9nuhqfjQ0NI9caf238tFyl7I0KES7pJyWpKgQ2auzcBQbJft6Dw==" length="7094670" />
     </item>
   </channel>
 </rss>
