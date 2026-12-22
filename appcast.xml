@@ -6,6 +6,20 @@
     <description>Moon updates</description>
     <language>en</language>
     <item>
+      <title>Moon 1.2.2</title>
+      <pubDate>Tue, 22 Dec 2026 23:56:30 GMT</pubDate>
+      <sparkle:version>1020203</sparkle:version>
+      <sparkle:shortVersionString>1.2.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description>## New
+
+- Drawing toolbar: keep from 1 to 6 colors, and add or remove them in its editor
+- Drawing: starts again with the color and width you used last
+- Drawing pointer: the cursor draws from its very tip, with a dot at its tail as wide as the line in its color; the pen can show the dot alone, and Settings has a strip to try both
+- Marker, lines, arrows and shapes show that cursor too</description>
+      <enclosure url="https://github.com/nikitasova/moon/releases/download/v1.2.2/Moon-1.2.2.dmg" type="application/octet-stream" sparkle:edSignature="NpJZqd0eHg0+w7EYpSuejBAIZbZTUv7NeHqAnv8svd+pQzDV52h347waGPxh5CFR0WoHSLWGQ9uN6HNbkQoxAg==" length="8372489" />
+    </item>
+    <item>
       <title>Moon 1.2.1</title>
       <pubDate>Tue, 22 Dec 2026 02:18:48 GMT</pubDate>
       <sparkle:version>1020103</sparkle:version>
@@ -53,26 +67,6 @@
 
 - The All Icons list no longer flickers when it opens</description>
       <enclosure url="https://github.com/nikitasova/moon/releases/download/v1.1.1/Moon-1.1.1.dmg" type="application/octet-stream" sparkle:edSignature="3QofuAR4bzgM53hHeMQ6Z46792gLSBi4GXGXUAVUoK+G/FG0wXXHSTfjuEBUJu/bhTocVSZimmUDugv3CI2sBA==" length="7412473" />
-    </item>
-    <item>
-      <title>Moon 1.1.0</title>
-      <pubDate>Mon, 14 Dec 2026 10:28:48 GMT</pubDate>
-      <sparkle:version>1010003</sparkle:version>
-      <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description>## New
-
-- Network apps: see which apps use the network, with their speed, ports and connections, in the Status list, the app window and the panel's Network tile
-- Status list: choose how often it refreshes, from 2 to 30 seconds, or refresh it only by hand; grow it with a double click on its top edge, fold it by clicking Status again
-- Full process names and paths on hover, copied from the row's menu
-- Menu bar: right-click the toggle to show all icons
-
-## Fixed
-
-- Battery health now matches macOS
-- Devices behind a receiver show when they charge, with a green bolt
-- Smaller fixes in Settings</description>
-      <enclosure url="https://github.com/nikitasova/moon/releases/download/v1.1.0/Moon-1.1.0.dmg" type="application/octet-stream" sparkle:edSignature="1sn9SwZqrNjQfwkyOStxIev4ZxdHiIx+fZ0BziOXO6/nX8HlisdmhK9PDIuXkG8Q0WKdl0m7PrEO6AjdvnEnDg==" length="7356707" />
     </item>
   </channel>
 </rss>
