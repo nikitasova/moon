@@ -6,6 +6,27 @@
     <description>Moon updates</description>
     <language>en</language>
     <item>
+      <title>Moon 1.2.0</title>
+      <pubDate>Tue, 22 Dec 2026 01:17:06 GMT</pubDate>
+      <sparkle:version>1020003</sparkle:version>
+      <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description>## New
+
+- Presentation: draw over any app with a pen, marker, lines, arrows, shapes and text, point with a laser, open a blank board or save a snapshot of the screen
+- Drawing toolbar: keep it at any edge of the screen, choose its buttons and colors
+- Cursor: turn on a highlight around the pointer, a spotlight that dims the rest of the screen, or a round or square magnifier
+- Layout: now in Tools, with a switch to turn it off
+
+## Fixed
+
+- Lists in the window open more smoothly, and the Status cards stay in place while the app list grows
+- A tile dragged in Panel no longer carries its + or × along
+- Layout no longer asks for Input Monitoring when it doesn't need it
+- In Russian, the Panel page and the Awake times no longer show English</description>
+      <enclosure url="https://github.com/nikitasova/moon/releases/download/v1.2.0/Moon-1.2.0.dmg" type="application/octet-stream" sparkle:edSignature="/vsjMV8QgxhL/UsE7Y5GKWVFQCPVvFIadmjiCL7UyOxxKGHoq9XJKtJ1hHOW68xaWJy1+LEfBW/qhYZIxC/ACg==" length="8350597" />
+    </item>
+    <item>
       <title>Moon 1.1.1</title>
       <pubDate>Mon, 14 Dec 2026 11:48:58 GMT</pubDate>
       <sparkle:version>1010103</sparkle:version>
@@ -50,17 +71,6 @@
 
 - Keep the panel closed on a click on the menu bar icon</description>
       <enclosure url="https://github.com/nikitasova/moon/releases/download/v1.0.2/Moon-1.0.2.dmg" type="application/octet-stream" sparkle:edSignature="B3fl+kXWwQ5SsK6WGaFfz+rsuz9uA6L5p/E9nuhqfjQ0NI9caf238tFyl7I0KES7pJyWpKgQ2auzcBQbJft6Dw==" length="7094670" />
-    </item>
-    <item>
-      <title>Moon 1.0.1</title>
-      <pubDate>Tue, 08 Dec 2026 15:39:46 GMT</pubDate>
-      <sparkle:version>1000103</sparkle:version>
-      <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description>## Fixed
-
-- Keep the hid++ run loop mode alive while a receiver is scheduled</description>
-      <enclosure url="https://github.com/nikitasova/moon/releases/download/v1.0.1/Moon-1.0.1.dmg" type="application/octet-stream" sparkle:edSignature="cboGN4lEANcP4t7BM+EfxxnaTq/eGrm0jOKQyksLXkBABBjtEXoOq74f4mzBrOskoqC/hAJsw18Zv4qB3sziAw==" length="7093446" />
     </item>
   </channel>
 </rss>
