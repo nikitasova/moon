@@ -3,8 +3,8 @@
 <h1 align="center">Moon</h1>
 
 <p align="center"><b>Discover the Moon — a quiet menu bar companion for macOS.</b><br>
-Status, drawing on the screen, keyboard layout, menu bar icons, moving windows, displays, Clean and Awake, all in one
-small app.</p>
+Status, drawing on the screen, a reference board, keyboard layout, menu bar icons, moving windows, displays and their
+inputs over DDC/CI, Clean and Awake, all in one small app.</p>
 
 <p align="center">
   <a href="https://github.com/nikitasova/moon/releases/latest"><img src="https://img.shields.io/github/v/release/nikitasova/moon?label=version&style=flat&color=8787D7" alt="Version"></a>
@@ -42,7 +42,7 @@ launch macOS asks once whether to open it. Updates come from inside Moon: it che
 installing.
 
 🧪 **Tested on** a Mac with Apple M4 Max and macOS 15 Sequoia. Intel Macs run the same app but haven't been tested:
-turning displays off isn't available there, and temperatures may not show.
+turning displays off and switching monitor inputs aren't available there, and temperatures may not show.
 
 🔑 **Permissions.** Moon asks for each one when you turn on the feature that needs it:
 
@@ -69,7 +69,7 @@ The Moon phase and a battery check wake it once an hour.
 ## 🔒 Privacy
 
 No telemetry, no account. Moon goes online only to check for updates and for the speed test you start yourself. What the
-magnifier shows and the snapshots you take stay on your Mac.
+magnifier shows, the snapshots you take and your reference boards stay on your Mac.
 
 ## 🗑️ Uninstall
 
@@ -91,7 +91,7 @@ Moon uses for updates, keeps its MIT License.
 
 ## 🔍 Keywords
 
-`macos`, `menu-bar`, `menu-bar-app`, `moon-phase`, `system-monitor`, `cpu-monitor`, `gpu-monitor`, `memory-monitor`, `disk-monitor`, `network-monitor`, `battery-monitor`, `temperature-sensors`, `bluetooth-battery`, `keyboard-layout`, `input-source-switcher`, `menu-bar-manager`, `hide-menu-bar-icons`, `window-mover`, `multi-monitor`, `turn-off-display`, `keyboard-cleaner`, `keep-awake`, `prevent-sleep`, `screen-annotation`, `draw-on-screen`, `laser-pointer`, `cursor-highlighter`, `spotlight`, `screen-magnifier`, `presentation`, `apple-silicon`, `swift`, `swiftui`, `homebrew-cask`, `sparkle`
+`macos`, `menu-bar`, `menu-bar-app`, `moon-phase`, `system-monitor`, `cpu-monitor`, `gpu-monitor`, `memory-monitor`, `disk-monitor`, `network-monitor`, `battery-monitor`, `temperature-sensors`, `bluetooth-battery`, `keyboard-layout`, `input-source-switcher`, `menu-bar-manager`, `hide-menu-bar-icons`, `window-mover`, `multi-monitor`, `turn-off-display`, `ddc-ci`, `monitor-input-switcher`, `reference-board`, `moodboard`, `keyboard-cleaner`, `keep-awake`, `prevent-sleep`, `screen-annotation`, `draw-on-screen`, `laser-pointer`, `cursor-highlighter`, `spotlight`, `screen-magnifier`, `presentation`, `apple-silicon`, `swift`, `swiftui`, `homebrew-cask`, `sparkle`
 
 ---
 
