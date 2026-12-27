@@ -6,6 +6,25 @@
     <description>Moon updates</description>
     <language>en</language>
     <item>
+      <title>Moon 1.3.0</title>
+      <pubDate>Sun, 27 Dec 2026 22:51:17 GMT</pubDate>
+      <sparkle:version>1030003</sparkle:version>
+      <sparkle:shortVersionString>1.3.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description>## New
+
+- References: a board of pictures that floats over any app, with notes, groups and drawing
+- Monitor inputs (DDC/CI): switch an external monitor between your Mac and another computer from the menu
+- Displays: turning displays off and switching inputs each have a switch of their own
+- Panel: new References and Displays tiles; a click on the top of a tile opens its page, and Top processes opens the whole list
+
+## Fixed
+
+- Devices: a mouse behind a Logitech receiver no longer goes missing while it sleeps
+- Battery health is the number macOS itself shows</description>
+      <enclosure url="https://github.com/nikitasova/moon/releases/download/v1.3.0/Moon-1.3.0.dmg" type="application/octet-stream" sparkle:edSignature="OomaYGm/Az6DH5VzPvrorx5YV8xkaYGmeNhWCysdvi+TUiYQDoGCkRlkfoDQXKA7llCOKvrxcViMtJkQ6Eq6Cw==" length="10720893" />
+    </item>
+    <item>
       <title>Moon 1.2.2</title>
       <pubDate>Tue, 22 Dec 2026 23:56:30 GMT</pubDate>
       <sparkle:version>1020203</sparkle:version>
@@ -52,21 +71,6 @@
 - Layout no longer asks for Input Monitoring when it doesn't need it
 - In Russian, the Panel page and the Awake times no longer show English</description>
       <enclosure url="https://github.com/nikitasova/moon/releases/download/v1.2.0/Moon-1.2.0.dmg" type="application/octet-stream" sparkle:edSignature="/vsjMV8QgxhL/UsE7Y5GKWVFQCPVvFIadmjiCL7UyOxxKGHoq9XJKtJ1hHOW68xaWJy1+LEfBW/qhYZIxC/ACg==" length="8350597" />
-    </item>
-    <item>
-      <title>Moon 1.1.1</title>
-      <pubDate>Mon, 14 Dec 2026 11:48:58 GMT</pubDate>
-      <sparkle:version>1010103</sparkle:version>
-      <sparkle:shortVersionString>1.1.1</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description>## New
-
-- Updates: if you missed a few versions, the update window shows what changed in each of them, newest on top
-
-## Fixed
-
-- The All Icons list no longer flickers when it opens</description>
-      <enclosure url="https://github.com/nikitasova/moon/releases/download/v1.1.1/Moon-1.1.1.dmg" type="application/octet-stream" sparkle:edSignature="3QofuAR4bzgM53hHeMQ6Z46792gLSBi4GXGXUAVUoK+G/FG0wXXHSTfjuEBUJu/bhTocVSZimmUDugv3CI2sBA==" length="7412473" />
     </item>
   </channel>
 </rss>
