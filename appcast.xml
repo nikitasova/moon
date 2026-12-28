@@ -6,6 +6,17 @@
     <description>Moon updates</description>
     <language>en</language>
     <item>
+      <title>Moon 1.3.2</title>
+      <pubDate>Mon, 28 Dec 2026 23:11:11 GMT</pubDate>
+      <sparkle:version>1030203</sparkle:version>
+      <sparkle:shortVersionString>1.3.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description>## Fixed
+
+- Updates: one click on Update now downloads the new version and asks to relaunch, and Try Again does the same after a failed download</description>
+      <enclosure url="https://github.com/nikitasova/moon/releases/download/v1.3.2/Moon-1.3.2.dmg" type="application/octet-stream" sparkle:edSignature="Zz33BZxcyGP/TPED/MihpxHqHwNK2QNV6BwmiPyY8i0RB1XyALW1yf/JBkSKRb7GN0idgtG19X86z30x9q8SAg==" length="10711521" />
+    </item>
+    <item>
       <title>Moon 1.3.1</title>
       <pubDate>Mon, 28 Dec 2026 02:49:27 GMT</pubDate>
       <sparkle:version>1030103</sparkle:version>
@@ -52,19 +63,6 @@
 - Drawing pointer: the cursor draws from its very tip, with a dot at its tail as wide as the line in its color; the pen can show the dot alone, and Settings has a strip to try both
 - Marker, lines, arrows and shapes show that cursor too</description>
       <enclosure url="https://github.com/nikitasova/moon/releases/download/v1.2.2/Moon-1.2.2.dmg" type="application/octet-stream" sparkle:edSignature="NpJZqd0eHg0+w7EYpSuejBAIZbZTUv7NeHqAnv8svd+pQzDV52h347waGPxh5CFR0WoHSLWGQ9uN6HNbkQoxAg==" length="8372489" />
-    </item>
-    <item>
-      <title>Moon 1.2.1</title>
-      <pubDate>Tue, 22 Dec 2026 02:18:48 GMT</pubDate>
-      <sparkle:version>1020103</sparkle:version>
-      <sparkle:shortVersionString>1.2.1</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description>## Fixed
-
-- Magnifier: the picture no longer slides when you aim it near an edge of the screen
-- Cursor highlight: Tilt leans away the side you click, and the circle no longer offers Rotate
-- Drawing: the pointer dot of the regular and bold lines sits closer to their width</description>
-      <enclosure url="https://github.com/nikitasova/moon/releases/download/v1.2.1/Moon-1.2.1.dmg" type="application/octet-stream" sparkle:edSignature="NKw84LeAX2zMhFs+Hlg7Gz8uPqhnH+Br5mvVkBBNP+EX3FiNJu0q+ZwOL1ZU/TKw2fOXUAEaxq721Sk6EU5xAw==" length="8338020" />
     </item>
   </channel>
 </rss>
